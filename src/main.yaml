@@ -218,9 +218,9 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 因为本案例代码是用python语言编写的，所以我们需要安装python环境，才能够将运行python代码，想要更深入了解python可点击👉 [Python文档](https://www.python.org/doc/)。
-        - 大家可以根据自己电脑的操作系统下载相应的安装包，windows系统，点击下载👉*[Python安装包](https://res.pandateacher.com/TNNI82J11668507966070.10)，mac系统点击下载👉*[Python安装包](https://res.pandateacher.com/ENW92N841668507966072.10)
-        - 如果大家想要具体的安装教程，可以免费订阅我们的python安装教程，点击右边👉进行订阅。
+        - 因为本案例代码是用python语言编写的，所以我们需要安装python环境，才能够将运行python代码，想要更深入了解python可点击蓝色字体👉 [Python文档](https://www.python.org/doc/)。
+        - 大家可以根据自己电脑的操作系统下载相应的安装包，windows系统，点击下载👉*[Windows-Python安装包](https://res.pandateacher.com/TNNI82J11668507966070.10)，mac系统点击下载👉*[Mac-Python安装包](https://res.pandateacher.com/ENW92N841668507966072.10)
+        - 如果大家想要具体的安装教程，可以回到吴枫订阅平台免费订阅吴枫教你python安装秘籍课。
   - 大纲:
       标题: 1.2 Vscode编辑器
       等级: 3
