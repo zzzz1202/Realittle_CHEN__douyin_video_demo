@@ -340,6 +340,9 @@ $schema: Dialog
       类型: desktop
       文稿路径: 双栏练习场
       标题: 爬取抖音视频
+      参数: 
+          desktop:
+            云桌面id : dt-7vBd2Edg
   - 大纲:
       标题: 四、知识补给站
       等级: 1
