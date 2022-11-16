@@ -227,7 +227,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - VSCode是一个编辑器软件 可以帮助我们 运行 扩展名为.py的文件，就像我们如果要打开 文件名后缀 是.doc 以及 .xlsx 的文件，都需要先下载wps软件才能带打开这些文件。
+        - VSCode是一个编辑器软件 可以帮助我们 运行 扩展名为.py的文件，就像我们如果要打开 文件名后缀 是.doc 以及 .xlsx 的文件，都需要先下载wps软件才能够打开这些文件。
         - 同样的理解 VSCode 这个软件，可以打开 python代码文件，想要进一步了解可以点击蓝色字体阅读👉[Vscode文档](https://code.visualstudio.com/docs)进行了解。
         - 安装的时候，可以根据自己电脑的操作系统下载相应的安装包，windows系统点击下载👉 [Windows-Vscode安装包](https://res.pandateacher.com/1ICV4O8S1668162086767.zip)，mac系统点击下载👉[Mac-Vscode安装包](https://res.pandateacher.com/ID2Y4JZW1668162142012.zip)。
   - 大纲:
@@ -272,8 +272,12 @@ $schema: Dialog
        谁: 吴枫
        说:
         - 我们会发现，上面显示了很多我们不知道的**模块**和**库**，吴枫老师来告诉你，其实这些模块和库正是能够让这个案例代码跑起来的重要组成部分。
-        - 需要想要了解这些模块和库的使用，可以点击模块和库相对于的链接进行查看。
-        - 1. 点击[autopep8](https://pypi.org/project/autopep8/#installation)就可以查看。
+        - 需要想要了解这些模块和库的使用，可以点击相对应的模块和库的链接进行查看。
+  - 发言:
+       谁: 吴枫
+       说:
+        - |
+          * 点击[autopep8](https://pypi.org/project/autopep8/#installation)就可以查看。
         - 2. 点击[certifi](https://pypi.org/project/certifi/)就可以查看。
         - 3. 点击[charset-normalizer](https://pypi.org/project/charset-normalizer/)就可以查看。
         - 4. 点击[commonmark](https://pypi.org/project/commonmark/)就可以查看。
