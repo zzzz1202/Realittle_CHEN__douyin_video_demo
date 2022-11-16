@@ -288,7 +288,7 @@ $schema: Dialog
           *  [idna](https://pypi.org/project/idna/)
           *  [multiprocess](https://pypi.org/project/multiprocess/)
           *  [ply](https://pypi.org/project/ply/)
-          *  [pycodestyle](https://pypi.org/project/pycodestyle/)就可以查看.
+          *  [pycodestyle](https://pypi.org/project/pycodestyle/)
           *  [requests](https://pypi.org/project/requests/)
           *  [rich](https://pypi.org/project/rich/)
           *  [six](https://pypi.org/project/six/)
