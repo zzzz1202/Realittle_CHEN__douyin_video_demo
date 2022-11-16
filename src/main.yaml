@@ -278,20 +278,20 @@ $schema: Dialog
        说:
         - |
           * 点击[autopep8](https://pypi.org/project/autopep8/#installation)就可以查看。
-        - 2. 点击[certifi](https://pypi.org/project/certifi/)就可以查看。
-        - 3. 点击[charset-normalizer](https://pypi.org/project/charset-normalizer/)就可以查看。
-        - 4. 点击[commonmark](https://pypi.org/project/commonmark/)就可以查看。
-        - 5. 点击 [dill](https://pypi.org/project/dill/)就可以查看。
-        - 6. 点击 [idna](https://pypi.org/project/idna/)就可以查看。
-        - 7. 点击 [multiprocess](https://pypi.org/project/multiprocess/)就可以查看。
-        - 8. 点击 [ply](https://pypi.org/project/ply/)就可以查看。
-        - 9. 点击 [pycodestyle](https://pypi.org/project/pycodestyle/)就可以查看.
-        - 10. 点击 [requests](https://pypi.org/project/requests/)就可以查看。
-        - 11. 点击 [rich](https://pypi.org/project/rich/)就可以查看。
-        - 12. 点击 [six](https://pypi.org/project/six/)就可以查看。
-        - 13. 点击 [toml](https://pypi.org/project/toml/)就可以查看。
-        - 14. 点击 [urllib3](https://pypi.org/project/urllib3/)就可以查看。
-        - 接下来我们可以在task.txt 文件开始设置一些信息。
+          * 点击[certifi](https://pypi.org/project/certifi/)就可以查看。
+          * 点击[charset-normalizer](https://pypi.org/project/charset-normalizer/)就可以查看。
+          * 点击[commonmark](https://pypi.org/project/commonmark/)就可以查看。
+          * 点击 [dill](https://pypi.org/project/dill/)就可以查看。
+          * 点击 [idna](https://pypi.org/project/idna/)就可以查看。
+          * 点击 [multiprocess](https://pypi.org/project/multiprocess/)就可以查看。
+          * 点击 [ply](https://pypi.org/project/ply/)就可以查看。
+          * 点击 [pycodestyle](https://pypi.org/project/pycodestyle/)就可以查看.
+          * 点击 [requests](https://pypi.org/project/requests/)就可以查看。
+          * 点击 [rich](https://pypi.org/project/rich/)就可以查看。
+          * 点击 [six](https://pypi.org/project/six/)就可以查看。
+          * 点击 [toml](https://pypi.org/project/toml/)就可以查看。
+          * 点击 [urllib3](https://pypi.org/project/urllib3/)就可以查看。
+          * 接下来我们可以在task.txt 文件开始设置一些信息。
   - 云桌面开机:
       云桌面id : dt-7vBd2Edg
   - 大纲:
