@@ -237,7 +237,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         - Node是跑本案例代码所依赖的系统环境，没有安装这个系统文件，这个代码是跑不起来的，想要了解Node可点击蓝色字体了解👉[Node文档](https://nodejs.org/en/docs/)。
-        - Node系统文件也是分windows和mac操作系统，大家根据自己电脑的操作系统下载相应的安装包，windows系统，点击下载👉[Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) ，mac系统点击下载👉[Node文档](https://nodejs.org/en/docs/)
+        - Node系统文件也是分windows和mac操作系统，大家根据自己电脑的操作系统下载相应的安装包，windows系统，点击下载👉[Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) ，mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
         - 接下来第二步就是下载我提供的案例代码包，这个也是我们后面学习案例代码的的一个重要素材。
   - 大纲:
       标题: 2. 下载代码文件并解压
