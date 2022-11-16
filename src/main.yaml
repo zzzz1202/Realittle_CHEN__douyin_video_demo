@@ -288,7 +288,8 @@ $schema: Dialog
         - 13. 点击 [toml](https://pypi.org/project/toml/)就可以查看。
         - 14. 点击 [urllib3](https://pypi.org/project/urllib3/)就可以查看。
         - 接下来我们可以在task.txt 文件开始设置一些信息。
-
+  - 云桌面开机:
+      云桌面id : dt-7vBd2Edg
   - 大纲:
       标题: 4. 在tasks文件填写要爬取的视频链接
       等级: 2
