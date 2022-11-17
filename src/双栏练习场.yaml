@@ -135,6 +135,7 @@ $schema: Dialog
        谁: 吴枫
        说:
         -  在终端窗口输入一条指令：pip install -r requirements. txt
+        -  这样就可以将代码所依赖的模块和库安装好。
 
   - 大纲:
       标题: d.在终端窗口输入一条指令：python main.py
