@@ -1,6 +1,6 @@
 {
   "name": "抖音视频爬虫案例分享",
-  "description": "手懒癌的抓取抖音视频的神器！",
+  "description": "手懒癌抓取抖音视频的神器！",
   "version": "0.0.1",
   "main": "main",
   "input": "src",
