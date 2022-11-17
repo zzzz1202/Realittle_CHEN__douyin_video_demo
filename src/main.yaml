@@ -263,7 +263,7 @@ $schema: Dialog
        谁: 吴枫
        说: 
         - 跑代码是一门手艺活，需要在终端输入以下代码       
-        - pip install -r requirements. txt
+        - pip install -r requirements.txt
   - 发言:
        谁: 吴枫
        说: 
