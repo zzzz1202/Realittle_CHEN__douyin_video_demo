@@ -70,15 +70,15 @@ $schema: Dialog
   - 图片:
         地址: https://res.pandateacher.com/9A2V9X4Y1667904800072.jpg
   - 发言:
-       谁: 吴枫
-       说:
-        - 打开后应该如图下所示：
+      谁: 吴枫
+      说:
+       - 打开后应该如图下所示：
   - 图片:
         地址: https://res.pandateacher.com/YHFUFSI41667896042149.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 打开后是否如图所示？
+      谁: 吴枫
+      说:
+       - 打开后是否如图所示？
   - 单选:
         选项:
           - 是的，没问题
@@ -108,26 +108,26 @@ $schema: Dialog
       标题: b. 将下面的链接粘贴在下图所示的代码框内
       等级: 2
   - 发言:
-       谁: 吴枫
-       说:
-        - https://www.douyin.com/user/MS4wLjABAAAAF5ZfVgdRbJ3OPGJPMFHnDp2sdJaemZo3Aw6piEtkdOA
+      谁: 吴枫
+      说:
+       - https://www.douyin.com/user/MS4wLjABAAAAF5ZfVgdRbJ3OPGJPMFHnDp2sdJaemZo3Aw6piEtkdOA
   - 图片:
         地址: https://res.pandateacher.com/2EVW6Z8I1667896429080.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 粘贴好了吗？下面有个非常重要的步骤，就是**保存**！！
-        - 按住【ctrl+s】保存，能够防止代码留白，防止程序**找不到下载链接**
+      谁: 吴枫
+      说:
+       - 粘贴好了吗？下面有个非常重要的步骤，就是**保存**！！
+       - 按住【ctrl+s】保存，能够防止代码留白，防止程序**找不到下载链接**
   - 大纲:
       标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
       等级: 2
   - 图片:
         地址: https://res.pandateacher.com/NUAXMVKC1667897124348.png
   - 发言:
-       谁: 吴枫
-       说:
-        -  在终端窗口输入一条指令：pip install -r requirements.txt
-        -  这样就可以将代码所依赖的模块和库安装好。
+      谁: 吴枫
+      说:
+       - 在终端窗口输入一条指令：pip install -r requirements.txt
+       - 这样就可以将代码所依赖的模块和库安装好。
 
   - 大纲:
       标题: d.在终端窗口输入一条指令：python main.py
@@ -138,15 +138,15 @@ $schema: Dialog
       标题: e.输入完指令之后，点击【enter】回车键，使代码开始运行。
       等级: 2
   - 发言:
-       谁: 吴枫
-       说:
-        - 运行成功的图如下：
+      谁: 吴枫
+      说:
+       - 运行成功的图如下：
   - 图片:
         地址: https://res.pandateacher.com/VH7O2JUL1667897521688.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 打开文件夹后是否如图所示？
+      谁: 吴枫
+      说:
+       - 打开文件夹后是否如图所示？
   - 单选:
         选项:
           - 是的，我运行成功了
@@ -166,8 +166,8 @@ $schema: Dialog
           说:
            - 检查一下task是否保存，保存后再重新来一遍**新建终端**的操作试试看？相信你一定没问题。
   - 发言:
-       谁: 吴枫
-       说:
+      谁: 吴枫
+      说:
         - 这里我还为你准备了几个链接，都是非常有趣的视频，可以多尝试几次。
         - 链接1：https://www.douyin.com/user/MS4wLjABAAAAUDRMdteF-tylNCnOmYQ_iSnAo26f-i5Jlzbd2G9uwvB3TjsMrFvSyphtRmYfR7H6
         - 链接2：https://www.douyin.com/user/MS4wLjABAAAAZ4tsdtwes8aLJLES5I-Vg5tH3V8Z_G-PabQBFNOROrA
@@ -181,16 +181,16 @@ $schema: Dialog
   - 图片:
         地址: https://res.pandateacher.com/L5BV3ZK11667898200571.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 下载的视频文件会出现在文件夹里，点击即可查看。
+      谁: 吴枫
+      说:
+       - 下载的视频文件会出现在文件夹里，点击即可查看。
   - 大纲:
       标题: b.在电脑文件夹里查看
       等级: 2
   - 图片:
         地址: https://res.pandateacher.com/D6K7BMWU1667898454761.png
   - 发言:
-       谁: 吴枫
-       说:
-        - 看到红框里的文件夹路径了吗？下载的视频文件就保存在这里~
-        - 是不是感觉很神奇呢？，如果想要继续了解这个代码的其他使用技巧，就继续往下学习吧。
+      谁: 吴枫
+      说:
+       - 看到红框里的文件夹路径了吗？下载的视频文件就保存在这里~
+       - 是不是感觉很神奇呢？，如果想要继续了解这个代码的其他使用技巧，就继续往下学习吧。
