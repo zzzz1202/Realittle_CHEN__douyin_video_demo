@@ -23,7 +23,7 @@ $schema: Dialog
       等级: 1
       
   人物列表:
-    - 姓名: 吴枫
+    - 姓名: 吴枫 #123
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
   内容:
   - 大纲:
