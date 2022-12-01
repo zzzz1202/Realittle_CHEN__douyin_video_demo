@@ -67,15 +67,15 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 我相信你们也曾经想要尝试*用技术的方式*解决重复下载视频的工作。
-        - 但是你们会发现，*网络上的实操步骤文档*，对于python初学者来说，*难以实现代码运行成功的效果*。
+        - 我相信你们也曾经想要尝试**用技术的方式**解决重复下载视频的工作。
+        - 但是你们会发现，**网络上的实操步骤文档**，对于python初学者来说，**难以实现代码运行成功的效果**。
 
   - 发言:
        谁: 吴枫
        说:
         - 而我今天会提供你的不仅仅是实操步骤，更重要的是运行该代码的思路框架。
         - 如果你有一定的编程基础，这部分教程可以很好地帮助你。
-        - 那么你可以尝试用这个思路框架在自己的电脑上实现案例代码的的效果。
+        - 这样你就可以尝试用这个思路框架在自己的电脑上实现案例代码的的效果。
 
         - 效果如下👇
   - 图片:
@@ -88,35 +88,35 @@ $schema: Dialog
       标题: 1. 安装编程环境与系统文件
       等级: 2
   - 大纲:
-      标题: 1.1 Python环境、Vscode编辑器、Node系统
+      标题: 1.1 Python环境、VScode编辑器、Node系统
       等级: 3
   - 发言:
        谁: 吴枫
        说:
         - |
-        - 本案例代码的编程环境选用的是python环境和Vscode编辑器，如想要更深入了解Python和Vscode。
+         本案例代码的编程环境选用的是Python环境和VScode编辑器，如想要更深入了解Python和VScode，可点击下方链接进行阅读。
          * Python可点击链接阅读👉 [Python文档](https://www.python.org/doc/)
-         * Vscode可点击链接阅读👉 [Vscode文档](https://code.visualstudio.com/docs)
+         * VScode可点击链接阅读👉 [VScode文档](https://code.visualstudio.com/docs)
          * Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
 
   - 发言:
        谁: 吴枫
        说:
         - |
-         你可以根据自己电脑系统选择下载相应的安装包。
+         同时我们还给你提供了安装包，你可以根据自己电脑系统选择下载相应的安装包。
          #### Python环境安装
-          * windows系统点击下载👉[Windows-Python安装包](https://res.pandateacher.com/TNNI82J11668507966070.10)
-          * mac系统点击下载👉[Mac-Python安装包](https://res.pandateacher.com/ENW92N841668507966072.10)
-         #### Vscode编辑器
-          * windows系统点击下载👉 [Windows-Vscode安装包](https://res.pandateacher.com/1ICV4O8S1668162086767.zip)
-          * mac系统点击下载👉[Mac-Vscode安装包](https://res.pandateacher.com/ID2Y4JZW1668162142012.zip)
+          * Windows系统点击下载👉[Windows-Python安装包](https://res.pandateacher.com/TNNI82J11668507966070.10)
+          * Mac系统点击下载👉[Mac-Python安装包](https://res.pandateacher.com/ENW92N841668507966072.10)
+         #### VScode编辑器
+          * Windows系统点击下载👉 [Windows-VScode安装包](https://res.pandateacher.com/1ICV4O8S1668162086767.zip)
+          * Mac系统点击下载👉[Mac-VScode安装包](https://res.pandateacher.com/ID2Y4JZW1668162142012.zip)
          #### Node系统文件
-          * windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) 
-          * mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
+          * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) 
+          * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
   - 发言:
        谁: 吴枫
        说:
-        - 如果安装过程中遇到困难，我们还为你准备了详细的安装教程，可以点击链接👉[等待放python&Vscode安装课](https://res.pandateacher.com/ENW92N841668507966072.10)
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装教程，可以注册并登录吴枫订阅平台并进行学习链接👉[吴枫订阅平台](https://hello-wufeng.feishu.cn/wiki/wikcnzQHyLKy6e8gd89F5lULbNf)
 
         - 接下来第二步就是下载我提供的案例代码包，这个也是我们后面学习案例代码的的一个重要素材。
   - 大纲:
@@ -140,10 +140,11 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说: 
+        - 复制以下代码，粘贴在终端，点击回车运行。
         - |
-         复制以下代码，粘贴在终端，点击回车运行
          ```python
          pip install -r requirements.txt
+         ```
 
   - 发言:
        谁: 吴枫
@@ -199,8 +200,9 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
+        - 复制以下代码，粘贴在终端，点击回车运行。
         - |
-         复制以下代码，粘贴在终端，点击回车运行
+       
          ```python
          python main.py
          ```
