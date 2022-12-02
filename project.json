@@ -1,7 +1,7 @@
 {
   "name": "批量采集抖音视频",
   "description": "手懒癌抓取抖音视频的神器！",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/4f9c12e4/_TUoCgnYvqDRIEXg6ApI4.webp.png"
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/4HXyA7JHyz9b0l0NM7hRU.webp.png"
 }
