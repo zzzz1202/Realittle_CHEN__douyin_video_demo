@@ -36,13 +36,8 @@ $schema: Dialog
       谁: 吴枫
       说:
        - 同学你好，👋欢迎来到吴枫的案例分享。
-           **<button onclick="
-           var myAudio = document.getElementById('selfintro');
-           myAudio.currentTime = 2;
-           myAudio.play(currentTime = 2);">
-           </button>**
-           <audio id="selfintro" onprogress src="https://static.cleword.cn/uploads/9dc019ae/JPfFEwJLHARxYLzWwtlMc.mp3" controls/>
-  - 发言:
+          <audio src="https://static.cleword.cn/uploads/9dc019ae/JPfFEwJLHARxYLzWwtlMc.mp3" controls/>
+  - 发言: 
       谁: 吴枫
       说:
        - 今天我们会用15分钟，学习**批量采集抖音视频**的案例。
