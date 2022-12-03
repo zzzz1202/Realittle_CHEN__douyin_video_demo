@@ -36,11 +36,7 @@ $schema: Dialog
       谁: 吴枫
       说:
        - 同学你好，👋欢迎来到吴枫的案例分享。
-          **<button onclick="
-            var myAudio = document.getElementById('selfintro');
-            myAudio.play();">【点我播放】
-          </button>**
-          <audio id="selfintro" src="https://static.cleword.cn/uploads/9dc019ae/JPfFEwJLHARxYLzWwtlMc.mp3" controls/>
+          <audio src="https://static.cleword.cn/uploads/9dc019ae/JPfFEwJLHARxYLzWwtlMc.mp3" controls/>
   - 发言: 
       谁: 吴枫
       说:
