@@ -32,6 +32,15 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
+       - 这个案例就是爬取抖音视频，那它可以实现怎样的效果呢？
+       - 我们一起来看一下👇
+  - 视频:
+      地址: https://res.pandateacher.com/ZGMKL48P1670231379034.mov
+      对齐: 居中  #可以设置居中居左居右
+      自动全屏播放: 是
+  - 发言:
+      谁: 吴枫
+      说:
        - 我们已经进入短视频时代。
        - 它承载着越来越多人的娱乐和社交需求。
        - 但它也逐渐成为大量信息和知识的载体，具有了存储的价值。
@@ -66,7 +75,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 我相信你们也曾经想要尝试**用技术的方式**解决重复下载视频的工作。
+        - 当让，我相信你们也曾经想要尝试**用技术的方式**解决重复下载视频的工作。
         - 但是你们会发现，**网络上的实操步骤文档**，对于python初学者来说，**难以实现代码运行成功的效果**。
 
   - 发言:
@@ -75,12 +84,14 @@ $schema: Dialog
         - 而我今天会提供你的不仅仅是实操步骤，更重要的是运行该代码的**思路框架**。
         - 如果你有一定的编程基础，这部分教程可以很好地帮助你。
         - 这样你就可以尝试用这个思路框架在自己的电脑上实现案例代码的的效果。
+  - 发言:
+      谁: 吴枫
+      说:
+        - 接下来我们一起简单快速了解一下本案例的基本教程吧。
+  - 大纲:
+      标题: 基本教程
+      等级: 1
 
-        - 效果如下👇
-  - 视频:
-      地址: https://res.pandateacher.com/6G5O6CM71669907589660.0
-      对齐: 居中  #可以设置居中居左居右
-      自动全屏播放: 是
 
   - 发言:
        谁: 吴枫
@@ -95,30 +106,14 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
+        - 本案例代码的编程环境选用的是Python环境和VScode编辑器。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装课，可以注册课灵并登录吴枫订阅平台并进行学习，点击链接👉[吴枫订阅平台](https://wufeng.cleword.com/invite-join/invt71ojww0Sa4qVas0BhSswj)。
+        - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
+        - 同时我们也提供了Node安装包给大家下载
         - |
-         本案例代码的编程环境选用的是Python环境和VScode编辑器，如想要更深入了解Python和VScode，可点击下方链接进行阅读。
-         * Python可点击链接阅读👉 [Python文档](https://www.python.org/doc/)
-         * VScode可点击链接阅读👉 [VScode文档](https://code.visualstudio.com/docs)
-         * Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
-
-  - 发言:
-       谁: 吴枫
-       说:
-        - |
-         同时我们还给你提供了安装包，你可以根据自己电脑系统选择下载相应的安装包。
-         #### Python环境安装
-          * Windows系统点击下载👉[Windows-Python安装包](https://res.pandateacher.com/TNNI82J11668507966070.10)
-          * Mac系统点击下载👉[Mac-Python安装包](https://res.pandateacher.com/ENW92N841668507966072.10)
-         #### VScode编辑器
-          * Windows系统点击下载👉 [Windows-VScode安装包](https://res.pandateacher.com/1ICV4O8S1668162086767.zip)
-          * Mac系统点击下载👉[Mac-VScode安装包](https://res.pandateacher.com/ID2Y4JZW1668162142012.zip)
          #### Node系统文件
-          * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) 
-          * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
-  - 发言:
-       谁: 吴枫
-       说:
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装教程，可以注册并登录吴枫订阅平台并进行学习链接👉[吴枫订阅平台](https://hello-wufeng.feishu.cn/wiki/wikcnzQHyLKy6e8gd89F5lULbNf)。
+         * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) 
+         * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
 
 
   - 大纲:
