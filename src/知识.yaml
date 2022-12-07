@@ -87,7 +87,8 @@ $schema: Dialog
   - 发言:
       谁: 吴枫
       说:
-        - 接下来我们一起简单快速了解一下本案例的基本教程吧。
+        - 相
+          接下来我们一起简单快速了解一下本案例的基本教程吧。
   - 大纲:
       标题: 基本教程
       等级: 1
@@ -199,6 +200,8 @@ $schema: Dialog
          ```python
          python main.py
          ```
+  - 图片:
+      地址: https://res.pandateacher.com/IMTBH1KY1668246845946.png
   - 发言:
        谁: 吴枫
        说:
