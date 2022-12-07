@@ -137,9 +137,12 @@ $schema: Dialog
       标题: b. 将下面的链接粘贴在下图所示的代码框内
       等级: 2
   - 发言:
-      谁: 吴枫
+      谁: 吴枫 
       说:
-       - https://www.douyin.com/user/MS4wLjABAAAAF5ZfVgdRbJ3OPGJPMFHnDp2sdJaemZo3Aw6piEtkdOA
+      - |
+            ```python
+            https://www.douyin.com/user/MS4wLjABAAAAF5ZfVgdRbJ3OPGJPMFHnDp2sdJaemZo3Aw6piEtkdOA
+            ```
   - 图片:
         地址: https://res.pandateacher.com/2EVW6Z8I1667896429080.png
   - 发言:
@@ -204,11 +207,21 @@ $schema: Dialog
            - 检查一下task是否保存，保存后再重新来一遍**新建终端**的操作试试看？相信你一定没问题。
   - 发言:
       谁: 吴枫
-      说:
-        - 这里我还为你准备了几个链接，都是非常有趣的视频，可以多尝试几次。
-        - 链接1：https://www.douyin.com/user/MS4wLjABAAAAUDRMdteF-tylNCnOmYQ_iSnAo26f-i5Jlzbd2G9uwvB3TjsMrFvSyphtRmYfR7H6
-        - 链接2：https://www.douyin.com/user/MS4wLjABAAAAZ4tsdtwes8aLJLES5I-Vg5tH3V8Z_G-PabQBFNOROrA
-        - 链接3：https://www.douyin.com/user/MS4wLjABAAAAi6Nb_EEl9mNO4xaCsoPE5TtM3YAjnpLB45EU5zALC68
+      说: 
+      - 这里我还为你准备了几个链接，都是非常有趣的视频，可以多尝试几次。
+      - 点击右上角【复制内容】即可复制到剪贴板。
+      - |
+            ```python
+            https://www.douyin.com/user/MS4wLjABAAAAUDRMdteF-tylNCnOmYQ_iSnAo26f-i5Jlzbd2G9uwvB3TjsMrFvSyphtRmYfR7H6
+            ```
+      - |
+            ```python
+            https://www.douyin.com/user/MS4wLjABAAAAZ4tsdtwes8aLJLES5I-Vg5tH3V8Z_G-PabQBFNOROrA
+            ```
+      - |
+            ```python
+            https://www.douyin.com/user/MS4wLjABAAAAi6Nb_EEl9mNO4xaCsoPE5TtM3YAjnpLB45EU5zALC68
+            ```
   - 大纲:
       标题: 3.查看本地下载的视频文件
       等级: 1
