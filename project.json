@@ -1,7 +1,7 @@
 {
   "name": "批量采集抖音视频",
   "description": "手懒癌抓取抖音视频的神器！",
-  "version": "0.0.8",
+  "version": "0.0.6",
   "main": "main",
   "input": "src",
   "output": "out",
