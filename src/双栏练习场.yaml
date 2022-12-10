@@ -55,7 +55,7 @@ $schema: Dialog
       谁: 吴枫
       说:
         - 这是你将要使用的系统文件和代码文件压缩包，点击【上传至云桌面】，系统会自动帮助你解压至云桌面。
-        - 一定要等待它解压完成后，再使用VScode打开文件夹，不然会导致报错。
+        - 一定要等待它解压完成后，再使用VSCode打开文件夹，不然会导致报错。
   - 图片:
       地址: https://res.pandateacher.com/QPSB9KJB1670678401511.png
 
@@ -64,7 +64,7 @@ $schema: Dialog
        说:
         - 在开始操作之前，先安装Node系统，打开【系统文件】，并双击Node系统进行安装，如下图👇：
   - 图片:
-      地址: https://res.pandateacher.com/LOW1YY5R1670484262519.png
+      地址: https://res.pandateacher.com/7GU7ZTIT1670680066206.jpg
   - 发言:
        谁: 吴枫
        说:
@@ -72,13 +72,8 @@ $schema: Dialog
         - 在安装过程中，需要将这两个选项勾选上，如下图👇：
 
   - 图片:
-      地址: https://res.pandateacher.com/JDCKW8VN1670428833209.png
-  - 发言:
-       谁: 吴枫
-       说:
-        - 点击【finish】，即安装成功，如下图👇：
-  - 图片:
-      地址: https://res.pandateacher.com/891CUNLV1670409281486.jpg
+      地址: https://res.pandateacher.com/JOUDPMIR1670680112344.jpg
+
   - 发言:
        谁: 吴枫
        说:
@@ -89,21 +84,21 @@ $schema: Dialog
       标题: 1.打开文件夹
       等级: 1
   - 大纲:
-      标题: a.在桌面找到【代码运行文件】，右键点击它，选择【通过Code打开/Open with VsCode】
+      标题: a.在桌面找到【代码运行文件】，右键点击它，选择【通过Code打开/Open with VSCode】
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/GDWS65PK1670410352735.jpg
+        地址: https://res.pandateacher.com/DFLSO3RQ1670680276809.png
   - 大纲:
       标题: b.选择信任此作者
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/R8L4SDUK1670410011282.jpg
+        地址: https://res.pandateacher.com/2UA7EBTP1670680324484.jpg
   - 发言:
       谁: 吴枫
       说:
        - 打开后应该如图下所示：
   - 图片:
-        地址: https://res.pandateacher.com/SAY12Y5G1670410519063.jpg
+        地址: https://res.pandateacher.com/9EMEACKJ1670681155509.png
   - 发言:
       谁: 吴枫
       说:
@@ -132,9 +127,9 @@ $schema: Dialog
       标题: a.点击文件夹最下方的【task.txt】
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/NT8PF6991670411399507.jpg
+        地址: https://res.pandateacher.com/KRD8W9HY1670681463689.jpg
   - 大纲:
-      标题: b. 将下面的链接粘贴在下图所示的代码框内
+      标题: b. 将下面的链接粘贴在上图所示的代码框内
       等级: 2
   - 发言:
       谁: 吴枫 
@@ -143,8 +138,7 @@ $schema: Dialog
             ```python
             https://www.douyin.com/user/MS4wLjABAAAAF5ZfVgdRbJ3OPGJPMFHnDp2sdJaemZo3Aw6piEtkdOA
             ```
-  - 图片:
-        地址: https://res.pandateacher.com/GKOSIXRS1670411399370.jpg
+
   - 发言:
       谁: 吴枫
       说:
@@ -154,7 +148,7 @@ $schema: Dialog
       标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/Z31H16BJ1670411399610.png
+        地址: https://res.pandateacher.com/SFR4DT741670681555034.jpg
   - 发言:
       谁: 吴枫
       说:
@@ -166,9 +160,16 @@ $schema: Dialog
         ```python
         pip install -r requirements.txt
         ```
-       - 这样就可以将代码所依赖的模块和库安装好。
-
-  - 大纲:
+       - 如图👇
+  - 图片:
+        地址: https://res.pandateacher.com/UUSHMVSY1670681598691.jpg   
+  - 发言:
+      谁: 吴枫
+      说:
+       - 这样就可以将代码所依赖的模块和库安装好。如图👇：
+  - 图片:
+        地址: https://res.pandateacher.com/GRGWJEFR1670681734251.jpg
+  - 大纲:  
       标题: d.输入运行指令
       等级: 2
   - 发言:
@@ -183,7 +184,7 @@ $schema: Dialog
         python main.py
         ```
   - 图片:
-      地址: https://res.pandateacher.com/NELKFMWC1670411404316.png
+      地址: https://res.pandateacher.com/PJHOAN3B1670681811322.jpg
   - 大纲:
       标题: e.点击【enter】回车键，使代码开始运行
       等级: 2
@@ -192,7 +193,7 @@ $schema: Dialog
       说:
        - 运行成功的图如下：
   - 图片:
-        地址: https://res.pandateacher.com/WWFIACP11670411402082.png
+        地址: https://res.pandateacher.com/NYNEC9CX1670681874123.jpg
   - 发言:
       谁: 吴枫
       说:
@@ -241,10 +242,10 @@ $schema: Dialog
       标题: 3.查看本地下载的视频文件
       等级: 1
   - 大纲:
-      标题: a.在vscode内部查看
+      标题: a.在VSCode内部查看
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/F2B26Y6A1670411402214.png
+        地址: https://res.pandateacher.com/51PU69GT1670681962166.png
   - 发言:
       谁: 吴枫
       说:
@@ -253,9 +254,8 @@ $schema: Dialog
       标题: b.在电脑文件夹里查看
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/I5QEPR4F1670411405677.png
+        地址: https://res.pandateacher.com/NN37QB5J1670681996816.png
   - 发言:
       谁: 吴枫
       说:
        - 看到红框里的文件夹路径了吗？下载的视频文件就保存在这里。
-       - 是不是感觉很神奇呢？我还为你准备了补充知识，可以回到课程查看。
