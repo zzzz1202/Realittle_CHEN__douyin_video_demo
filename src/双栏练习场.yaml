@@ -43,7 +43,7 @@ $schema: Dialog
   - 云桌面上传:
       云桌面id: dt-lMXiTwLf 
       文件名: 系统文件
-      链接: https://res.pandateacher.com/DJOAUP7R1668690815786.zip
+      链接: https://res.pandateacher.com/DOQIDWYP1670580894816.zip
   - 云桌面上传:
       云桌面id: dt-lMXiTwLf 
       文件名: 代码运行文件
@@ -57,7 +57,7 @@ $schema: Dialog
         - 这是你将要使用的系统文件和代码文件压缩包，点击【上传至云桌面】，系统会自动帮助你解压至云桌面。
         - 一定要等待它解压完成后，再使用VScode打开文件夹，不然会导致报错。
   - 图片:
-      地址: https://res.pandateacher.com/1WZ9Z2FP1670322145589.jpg
+      地址: https://res.pandateacher.com/QPSB9KJB1670678401511.png
 
   - 发言:
        谁: 吴枫
