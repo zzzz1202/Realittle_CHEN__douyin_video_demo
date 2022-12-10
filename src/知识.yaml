@@ -7,14 +7,11 @@ $schema: Dialog
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
   大纲列表:
-    - 标题: 案例背景
-      等级: 1
     - 标题: 基本教程
       等级: 1
     - 标题: 1. 安装编程环境与系统文件
       等级: 2
-    - 标题: 1.1 Python解释器、VSCode编辑器、Node系统文件
-      等级: 3
+
 
     - 标题: 2. 下载代码文件并解压
       等级: 2
@@ -24,65 +21,26 @@ $schema: Dialog
       等级: 2
     - 标题: 5. VSCode终端运行程序执行的指令
       等级: 2
- 
-  内容:
-  - 大纲:
-      标题: 案例背景
-      等级: 1
-  - 发言:
-      谁: 吴枫
-      说:
-       - 这个案例就是爬取抖音视频，那它可以实现怎样的效果呢？
-       - 我们一起来看一下👇
-  - 视频:
- 
-      地址: https://res.pandateacher.com/D8RSAOBW1670416641718.mov
-      对齐: 居中  #可以设置居中居左居右
-      自动全屏播放: 是
-  - 发言:
-      谁: 吴枫
-      说:
-       - 我们已经进入短视频时代。
-       - 它承载着越来越多人的娱乐和社交需求。
-       - 但它也逐渐成为大量信息和知识的载体，具有了存储的价值。
-       - 除了点赞收藏外，我们还可以将它下载到本地。
-       
-  - 图片:
-        地址: https://res.pandateacher.com/YTR3JG851668151794960.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 这个按钮看起来还挺人性化的，我们可以轻松将视频保存下来。
-        - 但是今天，在信息爆炸的时代，部分人需要大量且频繁地获取视频内容。
-        - 如果通过平台按钮逐个下载视频，效率会非常慢。
-        - 而且你会发现，很多视频并不能开放权限供每个人下载。
-  - 图片:
-        地址: https://res.pandateacher.com/IHMEFYNN1668158079408.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 今天的代码就可以解决以上的问题，不仅可以实现批量下载，还可以帮你去水印。
 
- 
+  内容:
+  
   - 大纲:
       标题: 基本教程
       等级: 1
-
 
   - 旁白: 安装运行代码环境是跑一个代码项目的重要步骤。
 
   - 大纲:
       标题: 1. 安装编程环境与系统文件
       等级: 2
-  - 大纲:
-      标题: 1.1 Python解释器、VSCode编辑器、Node系统
-      等级: 3
-  - 旁白: 云桌面已搭建好编程环境，以下步骤浏览即可
+
+
+
   - 发言:
        谁: 吴枫
        说:
         - 这个案例代码的编程环境选用的是Python解释器和VSCode编辑器。
-        - 如果你在安装过程中遇到困难，我们还为你准备了安装课，invtEers3gfaf5TK6nhpTwmXQ)。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉[吴枫安装指引](https://wufeng.cleword.com/invite-join/invtEers3gfaf5TK6nhpTwmXQ)。
         - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
         - 同时我们也提供了Node安装包给大家下载。
         - |
@@ -90,7 +48,7 @@ $schema: Dialog
          * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) 
          * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
 
-  - 旁白: 下载我提供的案例代码包，这个也是我们后面学习案例代码的的一个重要素材。
+  - 旁白: 案例代码包是学习案例代码的的一个重要素材。
   - 大纲:
       标题: 2. 下载代码文件并解压
       等级: 2
@@ -101,8 +59,10 @@ $schema: Dialog
         - 完成代码包的解压后，使用VSCode打开文件，并新建终端，准备运行代码，如下👇
 
   - 图片:
-        地址: https://res.pandateacher.com/CENWS72D1668246768818.png
-  - 旁白: 如果你顺利地完成上面的操作，就可以安装本案例所需要的模块和库了。
+        地址: https://res.pandateacher.com/ID7OI7NM1670678608084.png
+
+
+  - 旁白: 案例所依赖的模块和库，是让这个代码成功跑起来的核心关键点。
   - 大纲:
       标题: 3. VSCode终端输入安装模块的指令
       等级: 2
@@ -115,10 +75,7 @@ $schema: Dialog
         pip install -r requirements.txt
         ```
   - 图片:
-      地址: https://res.pandateacher.com/EBLMQPEW1670420473088.png
-
-  - 旁白: 本案例所依赖的**模块**和**库**，是让这个代码成功跑起来的核心关键点。
-
+      地址: https://res.pandateacher.com/8KRVBHO71670678729053.jpg
 
   - 发言:
       谁: 吴枫
@@ -127,7 +84,7 @@ $schema: Dialog
       名词解释:
        - 名词: 提示
          解释: |
-          这些库了解即可，因为是外网，需要梯子才可以查看。
+          这些库了解即可，因为是国外的网站，访问会受到一定的限制，需要梯子🪜才可以查看。
   - 发言:
       谁: 吴枫
       说:
@@ -146,18 +103,17 @@ $schema: Dialog
          *  [six](https://pypi.org/project/six/)
          *  [toml](https://pypi.org/project/toml/)
          *  [urllib3](https://pypi.org/project/urllib3/)
-        
+  - 旁白: task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。        
   - 大纲:
       标题: 4. 要爬取的视频链接填写在task.txt文件。
       等级: 2
-  - 旁白: task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。
   - 发言:
       谁: 吴枫
       说:
        - 点击task.txt文件，按照下面👇所提供的图进行填写，最后用**快捷键【ctrl+s】**进行保存。
 
   - 图片:
-        地址: https://res.pandateacher.com/IMTBH1KY1668246845946.png
+        地址: https://res.pandateacher.com/6SGQDHSW1670678862687.jpg
   - 发言:
        谁: 吴枫
        说:
@@ -167,7 +123,7 @@ $schema: Dialog
          * 2. 文件侧边栏图标有显示数字，意味着没有保存好。
          如下图👇：
   - 图片:
-        地址: https://res.pandateacher.com/TZU145WB1670425511422.png
+        地址: https://res.pandateacher.com/LJUMIW1Q1670678895273.png
 
 
   - 大纲:
@@ -184,19 +140,19 @@ $schema: Dialog
          ```
         - 如下图👇：
   - 图片:
-      地址: https://res.pandateacher.com/87P7BTSK1670416034068.png
+      地址: https://res.pandateacher.com/7L83K9UF1670678922703.jpg
   - 发言:
        谁: 吴枫
        说:
         - 代码运行结束后，如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/WCCQY3WL1668246808261.png
+        地址: https://res.pandateacher.com/FZMUNA151670678949962.jpg
   - 发言:
       谁: 吴枫
       说:
        - 下载好的短视频存放在代码文件里，如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/D6K7BMWU1667898454761.png
+        地址: https://res.pandateacher.com/TVRPZQ6Y1670678966770.png
   - 发言:
       谁: 吴枫
       说:
