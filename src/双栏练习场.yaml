@@ -62,18 +62,10 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 在开始操作之前，先安装Node系统，打开【系统文件】，并双击Node系统进行安装，如下图👇：
-  - 图片:
-      地址: https://res.pandateacher.com/7GU7ZTIT1670680066206.jpg
-  - 发言:
-       谁: 吴枫
-       说:
-
-        - 在安装过程中，需要将这两个选项勾选上，如下图👇：
-
-  - 图片:
-      地址: https://res.pandateacher.com/JOUDPMIR1670680112344.jpg
-
+        - 在开始操作之前，要先安装Node系统。
+        - 如果你没有安装Node的经验，可以跟着下面的视频完成安装👇
+  - 视频:
+      地址: https://res.pandateacher.com/GQU8NK2G1670816187444.mp4
   - 发言:
        谁: 吴枫
        说:
