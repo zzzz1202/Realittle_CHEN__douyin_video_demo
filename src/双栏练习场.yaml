@@ -57,7 +57,7 @@ $schema: Dialog
         - 这是你将要使用的系统文件和代码文件压缩包，点击【上传至云桌面】，系统会自动帮助你解压至云桌面。
         - 一定要等待它解压完成后，再使用VSCode打开文件夹，不然会导致报错。
   - 图片:
-      地址: https://res.pandateacher.com/QPSB9KJB1670678401511.png
+      地址: https://res.pandateacher.com/A8PJW5911670831503205.png
 
   - 发言:
        谁: 吴枫
@@ -65,7 +65,7 @@ $schema: Dialog
         - 在开始操作之前，要先安装Node系统。
         - 如果你没有安装Node的经验，可以跟着下面的视频完成安装👇
   - 视频:
-      地址: https://res.pandateacher.com/GQU8NK2G1670816187444.mp4
+      地址: https://res.pandateacher.com/GFRGULHB1670833208046.mp4
   - 发言:
        谁: 吴枫
        说:
@@ -79,18 +79,18 @@ $schema: Dialog
       标题: a.在桌面找到【代码运行文件】，右键点击它，选择【通过Code打开/Open with VSCode】
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/DFLSO3RQ1670680276809.png
+        地址: https://res.pandateacher.com/T9XXNQOG1670831850104.jpg
   - 大纲:
       标题: b.选择信任此作者
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/2UA7EBTP1670680324484.jpg
+        地址: https://res.pandateacher.com/QMRVZJ3A1670831850399.png
   - 发言:
       谁: 吴枫
       说:
        - 打开后应该如图下所示：
   - 图片:
-        地址: https://res.pandateacher.com/9EMEACKJ1670681155509.png
+        地址: https://res.pandateacher.com/97Y5UF981670831850418.png
   - 发言:
       谁: 吴枫
       说:
@@ -119,7 +119,7 @@ $schema: Dialog
       标题: a.点击文件夹最下方的【task.txt】
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/KRD8W9HY1670681463689.jpg
+        地址: https://res.pandateacher.com/KRNNI6831670831850534.png
   - 大纲:
       标题: b. 将下面的链接粘贴在上图所示的代码框内
       等级: 2
@@ -140,7 +140,7 @@ $schema: Dialog
       标题: c.在软件上方的导航栏找到【终端】，打开它并点击下方的【新建终端】
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/SFR4DT741670681555034.jpg
+        地址: https://res.pandateacher.com/5J4ZTK3U1670831850790.png
   - 发言:
       谁: 吴枫
       说:
@@ -154,15 +154,15 @@ $schema: Dialog
         ```
        - 如图👇
   - 图片:
-        地址: https://res.pandateacher.com/UUSHMVSY1670681598691.jpg   
+        地址: https://res.pandateacher.com/R1SWPVED1670831849761.png  
   - 发言:
       谁: 吴枫
       说:
        - 这样就可以将代码所依赖的模块和库安装好。如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/GRGWJEFR1670681734251.jpg
+        地址: https://res.pandateacher.com/4CQ34H9X1670831849663.png
   - 大纲:  
-      标题: d.输入运行指令
+      标题: d.新建一个终端，并在终端输入运行指令
       等级: 2
   - 发言:
       谁: 吴枫
@@ -176,7 +176,7 @@ $schema: Dialog
         python main.py
         ```
   - 图片:
-      地址: https://res.pandateacher.com/PJHOAN3B1670681811322.jpg
+      地址: https://res.pandateacher.com/PTLASU5Q1670832223758.png
   - 大纲:
       标题: e.点击【enter】回车键，使代码开始运行
       等级: 2
@@ -185,7 +185,7 @@ $schema: Dialog
       说:
        - 运行成功的图如下：
   - 图片:
-        地址: https://res.pandateacher.com/NYNEC9CX1670681874123.jpg
+        地址: https://res.pandateacher.com/VVUHQ59L1670831850700.png
   - 发言:
       谁: 吴枫
       说:
@@ -237,7 +237,7 @@ $schema: Dialog
       标题: a.在VSCode内部查看
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/51PU69GT1670681962166.png
+        地址: https://res.pandateacher.com/6WRIGFM61670831849228.png
   - 发言:
       谁: 吴枫
       说:
@@ -246,7 +246,7 @@ $schema: Dialog
       标题: b.在电脑文件夹里查看
       等级: 2
   - 图片:
-        地址: https://res.pandateacher.com/NN37QB5J1670681996816.png
+        地址: https://res.pandateacher.com/OORWK2821670831852487.png
   - 发言:
       谁: 吴枫
       说:

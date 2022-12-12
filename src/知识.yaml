@@ -59,7 +59,7 @@ $schema: Dialog
         - 完成代码包的解压后，使用VSCode打开文件，并新建终端，准备运行代码，如下👇
 
   - 图片:
-        地址: https://res.pandateacher.com/ID7OI7NM1670678608084.png
+        地址: https://res.pandateacher.com/5J4ZTK3U1670831850790.png
 
 
   - 旁白: 案例所依赖的模块和库，是让这个代码成功跑起来的核心关键点。
@@ -75,8 +75,7 @@ $schema: Dialog
         pip install -r requirements.txt
         ```
   - 图片:
-      地址: https://res.pandateacher.com/8KRVBHO71670678729053.jpg
-
+      地址: https://res.pandateacher.com/R1SWPVED1670831849761.png
   - 发言:
       谁: 吴枫
       说:
@@ -113,7 +112,7 @@ $schema: Dialog
        - 点击task.txt文件，按照下面👇所提供的图进行填写，最后用**快捷键【ctrl+s】**进行保存。
 
   - 图片:
-        地址: https://res.pandateacher.com/6SGQDHSW1670678862687.jpg
+        地址: https://res.pandateacher.com/KRNNI6831670831850534.png
   - 发言:
        谁: 吴枫
        说:
@@ -123,7 +122,7 @@ $schema: Dialog
          * 2. 文件侧边栏图标有显示数字，意味着没有保存好。
          如下图👇：
   - 图片:
-        地址: https://res.pandateacher.com/LJUMIW1Q1670678895273.png
+        地址: https://res.pandateacher.com/DPZ4PLEF1670832222056.png
 
 
   - 大纲:
@@ -140,19 +139,19 @@ $schema: Dialog
          ```
         - 如下图👇：
   - 图片:
-      地址: https://res.pandateacher.com/7L83K9UF1670678922703.jpg
+      地址: https://res.pandateacher.com/PTLASU5Q1670832223758.png
   - 发言:
        谁: 吴枫
        说:
         - 代码运行结束后，如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/FZMUNA151670678949962.jpg
+        地址: https://res.pandateacher.com/7FHBEND91670832223036.png
   - 发言:
       谁: 吴枫
       说:
        - 下载好的短视频存放在代码文件里，如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/TVRPZQ6Y1670678966770.png
+        地址: https://res.pandateacher.com/6GTV65SX1670832224175.png
   - 发言:
       谁: 吴枫
       说:
