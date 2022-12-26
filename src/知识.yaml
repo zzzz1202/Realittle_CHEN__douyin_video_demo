@@ -7,162 +7,87 @@ $schema: Dialog
     - 姓名: 吴枫
       地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
   大纲列表:
-    - 标题: 案例背景
-      等级: 1
     - 标题: 基本教程
       等级: 1
     - 标题: 1. 安装编程环境与系统文件
       等级: 2
-    - 标题: 1.1 Python环境、Vscode编辑器、Node系统文件
-      等级: 3
+
 
     - 标题: 2. 下载代码文件并解压
       等级: 2
-    - 标题: 3. VScode终端输入安装模块的指令
+    - 标题: 3. VSCode终端输入安装模块的指令
       等级: 2
     - 标题: 4. 要爬取的视频链接填写在task.txt文件。
       等级: 2
-    - 标题: 5. VScode终端运行程序执行的指令
+    - 标题: 5. VSCode终端运行程序执行的指令
       等级: 2
- 
-  内容:
-  - 大纲:
-      标题: 案例背景
-      等级: 1
-  - 发言:
-      谁: 吴枫
-      说:
-       - 我们已经进入短视频时代。
-       - 它承载着越来越多人的娱乐和社交需求。
-       - 但它也逐渐成为大量信息和知识的载体，具有了存储的价值。
-       - 除了点亮小红心之外，我们还可以将它下载到本地。
-       
-  - 图片:
-        地址: https://res.pandateacher.com/YTR3JG851668151794960.png
-  - 发言:
-      谁: 吴枫
-      说:
-        - 我们可以通过这个按钮，将视频保存到本地。
-        - 但是今天，在信息爆炸的时代，我们需要大量地获取我们想要的视频和内容。
-        - 如果通过平台按钮逐个下载视频，效率会非常慢。
-        - 而且或许你也发现了，很多视频并不能开放权限供每个人下载。
-  - 图片:
-        地址: https://res.pandateacher.com/IHMEFYNN1668158079408.png
-  - 发言:
-      谁: 吴枫
-      说:
-       - 在这些情况下，我们今天运行的代码就可以很好地帮助人们解决问题。
-       - 它可以利用你的计算机，进行视频的批量下载，且不受平台限制。
-       - 今天我们要跑的代码，一共是【532行】。
-       - 一个熟练度较高的Python毕业学员，可以用半天到一天的时间将它从**0到1**开发出来。
 
-  - 发言:
-      谁: 吴枫
-      说:
-        - 接下来我们一起了解一下本案例的基本教程吧。
+  内容:
+  
   - 大纲:
       标题: 基本教程
       等级: 1
 
-  - 发言:
-       谁: 吴枫
-       说:
-        - 我相信你们也曾经想要尝试**用技术的方式**解决重复下载视频的工作。
-        - 但是你们会发现，**网络上的实操步骤文档**，对于python初学者来说，**难以实现代码运行成功的效果**。
+  - 旁白: 安装运行代码环境是跑一个代码项目的重要步骤。
 
-  - 发言:
-       谁: 吴枫
-       说:
-        - 而我今天会提供你的不仅仅是实操步骤，更重要的是运行该代码的**思路框架**。
-        - 如果你有一定的编程基础，这部分教程可以很好地帮助你。
-        - 这样你就可以尝试用这个思路框架在自己的电脑上实现案例代码的的效果。
-
-        - 效果如下👇
-  - 视频:
-      地址: https://res.pandateacher.com/6G5O6CM71669907589660.0
-      对齐: 居中  #可以设置居中居左居右
-      自动全屏播放: 是
-
-  - 发言:
-       谁: 吴枫
-       说:
-        - 首先，安装运行代码环境是跑一个代码项目的重要步骤。
   - 大纲:
       标题: 1. 安装编程环境与系统文件
       等级: 2
-  - 大纲:
-      标题: 1.1 Python环境、VScode编辑器、Node系统
-      等级: 3
-  - 发言:
-       谁: 吴枫
-       说:
-        - |
-         本案例代码的编程环境选用的是Python环境和VScode编辑器，如想要更深入了解Python和VScode，可点击下方链接进行阅读。
-         * Python可点击链接阅读👉 [Python文档](https://www.python.org/doc/)
-         * VScode可点击链接阅读👉 [VScode文档](https://code.visualstudio.com/docs)
-         * Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
+
+
 
   - 发言:
        谁: 吴枫
        说:
+        - 这个案例代码的编程环境选用的是Python解释器和VSCode编辑器。
+        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装指引，点击链接👉[吴枫安装指引](https://wufeng.cleword.com/invite-join/invtEers3gfaf5TK6nhpTwmXQ)。
+        - 安装好之后，还需要安装Node系统文件，如果想要了解Node可点击链接阅读👉[Node文档](https://nodejs.org/en/docs/)
+        - 同时我们也提供了Node安装包给大家下载。
         - |
-         同时我们还给你提供了安装包，你可以根据自己电脑系统选择下载相应的安装包。
-         #### Python环境安装
-          * Windows系统点击下载👉[Windows-Python安装包](https://res.pandateacher.com/TNNI82J11668507966070.10)
-          * Mac系统点击下载👉[Mac-Python安装包](https://res.pandateacher.com/ENW92N841668507966072.10)
-         #### VScode编辑器
-          * Windows系统点击下载👉 [Windows-VScode安装包](https://res.pandateacher.com/1ICV4O8S1668162086767.zip)
-          * Mac系统点击下载👉[Mac-VScode安装包](https://res.pandateacher.com/ID2Y4JZW1668162142012.zip)
          #### Node系统文件
-          * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/G7QU8SUP1668571052732.12) 
-          * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/26NQH9MN1668570427319.12)
-  - 发言:
-       谁: 吴枫
-       说:
-        - 如果你在安装过程中遇到困难，我们还为你准备了详细的安装教程，可以注册并登录吴枫订阅平台并进行学习链接👉[吴枫订阅平台](https://hello-wufeng.feishu.cn/wiki/wikcnzQHyLKy6e8gd89F5lULbNf)。
+         * Windows系统点击下载👉 [Windows-Node文件](https://res.pandateacher.com/DOQIDWYP1670580894816.zip) 
+         * Mac系统点击下载👉[Mac-Node文件](https://res.pandateacher.com/HICEITTN1671019277362.zip)
 
-
+  - 旁白: 案例代码包是学习案例代码的的一个重要素材。
   - 大纲:
       标题: 2. 下载代码文件并解压
       等级: 2
   - 发言:
        谁: 吴枫
        说:
-        - 接下来第二步就是下载我提供的案例代码包，这个也是我们后面学习案例代码的的一个重要素材。
         - 点击链接下载👉[抖音视频爬取代码包](https://res.pandateacher.com/4AR8T1IE1667903816399.zip)
-        - 完成代码包的解压后，使用VScode打开文件，并新建终端，准备运行代码，如下👇
+        - 完成代码包的解压后，使用VSCode打开文件，并新建终端，准备运行代码，如下👇
 
   - 图片:
-        地址: https://res.pandateacher.com/CENWS72D1668246768818.png
+        地址: https://res.pandateacher.com/5J4ZTK3U1670831850790.png
+
+
+  - 旁白: 案例所依赖的模块和库，是让这个代码成功跑起来的核心关键点。
+  - 大纲:
+      标题: 3. VSCode终端输入安装模块的指令
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说: 
+       - 复制以下代码，粘贴在终端，点击回车运行。
+       - |
+        ```python
+        pip install -r requirements.txt
+        ```
+  - 图片:
+      地址: https://res.pandateacher.com/R1SWPVED1670831849761.png
   - 发言:
       谁: 吴枫
       说:
-       - 如果你顺利地完成上面的操作，就可以安装本案例所需要的模块和库了。
-  - 大纲:
-      标题: 3. VScode终端输入安装模块的指令
-      等级: 2
-  - 发言:
-       谁: 吴枫
-       说: 
-        - 复制以下代码，粘贴在终端，点击回车运行。
-        - |
-         ```python
-         pip install -r requirements.txt
-         ```
-
-
-  - 发言:
-       谁: 吴枫
-       说:
-
-        - 本案例所依赖的**模块**和**库**，是让这个代码成功跑起来的核心关键点。
-
-
+       - 这个项目依赖的模块，可以点击下方链接进行查看👇，这里有个提示
+      名词解释:
+       - 名词: 提示
+         解释: |
+          这些库了解即可，因为是国外的网站，访问会受到一定的限制，需要梯子🪜才可以查看。
   - 发言:
       谁: 吴枫
       说:
        - |
-         本项目依赖的模块，可以点击下方链接进行查看👇
          *  [autopep8](https://pypi.org/project/autopep8/#installation)
          *  [certifi](https://pypi.org/project/certifi/)
          *  [charset-normalizer](https://pypi.org/project/charset-normalizer/)
@@ -177,24 +102,31 @@ $schema: Dialog
          *  [six](https://pypi.org/project/six/)
          *  [toml](https://pypi.org/project/toml/)
          *  [urllib3](https://pypi.org/project/urllib3/)
-        
+  - 旁白: task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。        
   - 大纲:
       标题: 4. 要爬取的视频链接填写在task.txt文件。
       等级: 2
   - 发言:
       谁: 吴枫
       说:
-       - task.txt文件可以实现(爬虫)任务的个性化需求设置，是案例项目中的重要角色。
-       - 点击task.txt文件，按照下面👇所提供的图进行填写。
+       - 点击task.txt文件，按照下面👇所提供的图进行填写，最后用**快捷键【ctrl+s】**进行保存。
 
   - 图片:
-        地址: https://res.pandateacher.com/IMTBH1KY1668246845946.png
+        地址: https://res.pandateacher.com/KRNNI6831670831850534.png
   - 发言:
        谁: 吴枫
        说:
-        - 最后用快捷键【ctrl+s】进行保存。
+        - |
+         #### 检查代码是否保存的方法
+         * 1. 代码文件这里有白点显示，意味着没有保存好。
+         * 2. 文件侧边栏图标有显示数字，意味着没有保存好。
+         如下图👇：
+  - 图片:
+        地址: https://res.pandateacher.com/DPZ4PLEF1670832222056.png
+
+
   - 大纲:
-      标题: 5. VScode终端运行程序执行的指令
+      标题: 5. VSCode终端运行程序执行的指令
       等级: 2
   - 发言:
        谁: 吴枫
@@ -205,21 +137,24 @@ $schema: Dialog
          ```python
          python main.py
          ```
+        - 如下图👇：
+  - 图片:
+      地址: https://res.pandateacher.com/PTLASU5Q1670832223758.png
   - 发言:
        谁: 吴枫
        说:
         - 代码运行结束后，如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/WCCQY3WL1668246808261.png
+        地址: https://res.pandateacher.com/7FHBEND91670832223036.png
   - 发言:
       谁: 吴枫
       说:
        - 下载好的短视频存放在代码文件里，如图👇：
   - 图片:
-        地址: https://res.pandateacher.com/D6K7BMWU1667898454761.png
+        地址: https://res.pandateacher.com/6GTV65SX1670832224175.png
   - 发言:
       谁: 吴枫
       说:
-       - 这个案例代码在**5分钟内**不成功解决了日常重复下载短视频的工作，实现真正地提效和短视频自由。
+       - 这个案例代码在**5分钟内**不仅成功解决了日常重复下载短视频的工作，而且实现真正地提效和短视频自由。
 
        

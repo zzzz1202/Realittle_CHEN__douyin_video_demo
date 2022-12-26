@@ -1,7 +1,7 @@
 {
   "name": "批量采集抖音视频",
-  "description": "手懒癌抓取抖音视频的神器！",
-  "version": "0.0.6",
+  "description": "教你一个简单的方法批量下载无水印视频，新媒体运营的福音！",
+  "version": "0.0.10",
   "main": "main",
   "input": "src",
   "output": "out",
@@ -12,5 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "cover": "https://static.cleword.cn/uploads/5895f0c1/T3T-qiynSJBuJPP2gvjRd.webp.png"
+  "cover": "https://static.cleword.cn/uploads/4f9c12e4/vbA0jlVNWR4gz9AGz4YEF.webp.png"
 }
